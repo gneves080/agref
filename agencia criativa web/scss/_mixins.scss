@@ -1,0 +1,18 @@
+@mixin botao($bg) {
+  background: $bg;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+
+  &:hover {
+    opacity: 0.8;
+  }
+}
+
+@mixin centralizar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

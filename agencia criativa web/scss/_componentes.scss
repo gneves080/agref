@@ -1,0 +1,30 @@
+@use 'variaveis' as v;
+@use 'mixins' as m;
+
+// BOTÃO
+.botao {
+  &--primario {
+    @include m.botao(v.$cor-primaria);
+  }
+
+  &--secundario {
+    @include m.botao(v.$cor-secundaria);
+  }
+}
+
+// CARD
+.card {
+  background: #0f1b2f;
+  padding: v.$espacamento;
+  border-radius: 10px;
+
+  margin-bottom: v.$espacamento / 2;
+
+  &__titulo {
+    font-size: 18px;
+  }
+
+  &__descricao {
+    color: #aaa;
+  }
+}

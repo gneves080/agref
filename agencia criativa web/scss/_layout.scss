@@ -1,0 +1,14 @@
+@use 'variaveis' as v;
+
+.header {
+  padding: v.$espacamento;
+  background: v.$cor-secundaria;
+
+  &__titulo {
+    font-size: 24px;
+  }
+}
+
+.container {
+  padding: v.$espacamento * 2;
+}
